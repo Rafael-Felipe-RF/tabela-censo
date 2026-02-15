@@ -1,0 +1,93 @@
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f9;
+      margin: 20px;
+    }
+
+    /*****************Estilização das Imagens das Bandeiras e da seta*******************/
+    .seta{
+        width: 20px;
+    }
+
+    .bandeira{
+        width: 25px;
+        margin-right: 8px;
+    }
+
+    .bandeira-brasil{
+        width: 100%;
+        border-radius: 5px 5px 0px 0px;
+    }
+
+    /*************************Estilização Geral da Tabela************/
+    body{
+        background-color: rgba(206, 204, 204, 0.425);
+    }
+
+
+    /*.col-0{}
+    .col-estado{}
+    .col-pop{}
+    .col-pop-ant{}
+    .col-var-abs{}
+    .col-var{}
+    .col-porcentage{}
+    .col-pais{}*/
+
+    .container{
+        width: 85%;
+        margin: auto;
+        background-color: white;
+        border-radius: 5px;
+        box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.377);
+    }
+    
+    h1{
+        margin: 20px 0 15px 10px;
+        padding: 8px;
+        text-align: center;
+    }
+
+    hr{
+        width: 95%;
+    }
+
+    p{
+        text-indent: 35px;
+        padding: 0 15px 0 15px;
+    }
+
+    table{
+        font-size: 15px;
+        text-align: left;
+        margin: auto;
+        
+    }
+
+    table, tr, td, th{
+        border: 1px solid black;
+        border-collapse: collapse;
+        padding: 6px;
+         word-wrap: break-word;
+  overflow-wrap: anywhere;
+    }
+
+    thead{
+        height: 50px;
+        text-align: center;
+        background-color: #8EB1C7;
+        color: white;
+        font-size: 20px;
+        position: sticky;
+        top: 0;
+    }
+
+        
+    
+
+   
+
+   
+
+   
