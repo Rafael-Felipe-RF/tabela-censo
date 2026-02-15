@@ -1,5 +1,8 @@
 @charset  "utf-8";
 
+
+/*Estilização para telas Grandes*/
+
 @media screen and (min-width: 999px){
     body {
       font-family: Arial, Helvetica, sans-serif;
@@ -26,16 +29,6 @@
     body{
         background-color: rgba(206, 204, 204, 0.425);
     }
-
-
-    /*.col-0{}
-    .col-estado{}
-    .col-pop{}
-    .col-pop-ant{}
-    .col-var-abs{}
-    .col-var{}
-    .col-porcentage{}
-    .col-pais{}*/
 
     .container{
         width: 85%;
@@ -64,18 +57,9 @@
         font-size: 15px;
         text-align: left;
         margin: auto;
-        
     }
 
-    table, tr, td, th{
-        border: 1px solid black;
-        border-collapse: collapse;
-        padding: 6px;
-         word-wrap: break-word;
-  overflow-wrap: anywhere;
-    }
-
-    thead{
+     thead{
         height: 50px;
         text-align: center;
         background-color: #8EB1C7;
@@ -84,6 +68,16 @@
         position: sticky;
         top: 0;
     }
+
+    table, tr, td, th{
+        border: 1px solid black;
+        border-collapse: collapse;
+        padding: 6px;
+        word-wrap: break-word;
+        overflow-wrap: anywhere;
+    }
+
+   
 }
 
         
