@@ -1,7 +1,9 @@
 @charset  "utf-8";
 
 
-/*Estilização para telas Grandes*/
+/**************************************
+Estilização para telas Grandes
+**************************************/
 
 @media screen and (min-width: 999px){
     body {
@@ -80,7 +82,84 @@
    
 }
 
+
+/**************************************
+Estilização para telas Pequenas
+**************************************/
+
+    @media screen and (max-width: 999px){
+
+        /**********************************EStilização imagens bandeiras e seta***********************/
+        .bandeira-brasil{
+            width: 97%;
+            height: 20px;
+        }
+
+        .seta{
+            display: none;
+        }
+
+        /************************Estilização do título e parágrafos**************/
+
+        h1{
+            text-align: center;
+        }
+
+        p{
+            text-indent: 20px;
+            margin: 10px;
+            text-align: justify;
+        }
+
+        /****************************estilização das bordas da tabela***************************/
+
+        table, th, td, tr{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
         
+
+        /*******************Estilizaçção geral da tabela ***************/
+        
+
+        thead{
+        height: 0.8rem;
+        text-align: center;
+        background-color: #8EB1C7;
+        color: white;
+        font-size: 20px;
+        position: sticky;
+        top: 0;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    }
+
     
 
    
